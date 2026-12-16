@@ -2,6 +2,15 @@
 
 ## : b𝕕aᥡ ࣪ㅤ 09/03 ㅤ𓏼 ★ㅤ 𝕥ყpe oϝ  ოusic  ࣪ ㅤ Alternative/Indie
 ### ㅤ。 Coil & Sprout Kinnies 𓏼ㅤMain fandoms: Phighting & DW
+### ㅤฅㅤㅤMultishipper . Multifandom user! - Favs: Moonberry, Berryfunny, Fruitcake
+other fandoms: Forsaken, BFDI - TPOT, Madoka Magica, Drama Total, Deltarune, Regretevator, Let him go, South Park, Ennegrams (Not a fandom but a Community), etc
+
+
+`› ⩊ ‹ As a Ponytown user`
+Siempre mi persona estará en **_W2i_ | _C+h_ | _iwc_ | _DNC = Do not copy_**
+Todas mis skines son originales, guiandome de paletas y ante todo inspirandome, por favor no resubas mi skin a Pinterest Como si fuera de tu pertenencia, me fastidia demasiado y no quiero toparme con eso.
+
+Zona más activa : Dandy's World & 4saken
 
 `𓈒♡ ໃ゛ㅤ Before you Interact`
 
